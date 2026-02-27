@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gradient In CSS</title>
+    <style>
+    #grad1 {
+        height: 400px;
+        background-color: red; /* for browsers that do not supports gradient */
+        background-image: linear-gradient(to left bottom , red, orange , yellow, green, blue, pink);
+
+
+    }
+    #grad2 {
+        height: 400px;
+        background-color: red; /* for browsers that do not supports gradient */
+        background-image: radial-gradient( red, orange , yellow, green, blue, pink);
+
+    }
+    </style>
+</head>
+<body>
+
+    
+   <div id="grad1" style="text-align:center;margin:auto;color:black;
+    font-size:40px;font-weight:bold">This is Linear Gradient</div>
+
+    <div id="grad2" style="text-align:center;margin:auto;color:black;
+        font-size:40px;font-weight:bold">This is Radient Gradient</div>
+
+</body>
+</html>
